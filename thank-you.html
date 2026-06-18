@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cost &amp; Feasibility | Roosevelt Builders Seattle</title>
+<meta name="description" content="Find out what your project will cost, whether you can build on your property, and get a free feasibility review from Roosevelt Builders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.path-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1.5rem; }
+.feas-card { border-radius:14px; padding:2.5rem 2rem; text-decoration:none; display:block; border:2px solid var(--border); background:white; box-shadow:var(--shadow); transition:all 0.2s; cursor:pointer; }
+.feas-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-lg); }
+.feas-card .icon { font-size:2.2rem; margin-bottom:1rem; }
+.feas-card h3 { font-size:1.2rem; font-weight:700; color:var(--navy); margin-bottom:0.4rem; }
+.feas-card p { font-size:0.88rem; color:var(--gray); line-height:1.65; margin-bottom:1.2rem; }
+.feas-card.amber { border-top:4px solid var(--amber); }
+.feas-card.green { border-top:4px solid var(--green); }
+.feas-card.navy { border-top:4px solid var(--navy); }
+.feas-card.purple { border-top:4px solid #7c3aed; }
+.form-panel { display:none; margin-top:2.5rem; }
+.form-panel.visible { display:block; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-mark">RB</div>
+    <div class="nav-logo-text"><strong>Roosevelt Builders</strong><span>Seattle, WA · Est. 1991</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <div class="nav-dropdown">
+      <a href="projects.html">Projects ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="projects.html">All Projects</a>
+        <a href="projects.html?type=sfr">New Construction SFR</a>
+        <a href="projects.html?type=dadu">DADUs / ADUs</a>
+        <a href="projects.html?type=multifamily">Multifamily</a>
+        <a href="projects.html?type=renovation">Renovations</a>
+        <a href="projects.html?type=spec">Spec Homes</a>
+      </div>
+    </div>
+    <a href="investors.html">Investors</a>
+    <a href="land-acquisition.html">Land</a>
+    <div class="nav-dropdown">
+      <a href="faq.html">Resources ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="feasibility.html">Cost &amp; Feasibility</a>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+      </div>
+    </div>
+    <a href="trade-partners.html">Trade Partners</a>
+    <a href="team.html">Team</a>
+    <a href="warranty.html" class="nav-warranty">🔧 Warranty</a>
+    <a href="contact.html" class="nav-cta">Contact Us</a>
+  </div>
+</nav>
+<div class="page-hero">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Cost &amp; Feasibility</div>
+    <h1>Cost &amp; Feasibility Center</h1>
+    <p>Get a realistic picture of what your project will cost and whether your property can be developed. No pressure — just answers.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-eyebrow">Where Are You Starting?</div>
+      <div class="section-title">Choose Your Path</div>
+    </div>
+    <div class="path-grid mt-4">
+      <div class="feas-card amber" onclick="showPanel('canibuild')">
+        <div class="icon">🏗️</div>
+        <h3>Can I Build on My Property?</h3>
+        <p>Submit your address and we'll review zoning, setbacks, lot coverage, and development potential — and respond within 2 business days.</p>
+        <button class="btn btn-primary" type="button">Start Feasibility Check</button>
+      </div>
+      <div class="feas-card green" onclick="showPanel('cost')">
+        <div class="icon">💰</div>
+        <h3>What Will My Project Cost?</h3>
+        <p>Tell us about your project and we'll provide a realistic cost range based on current Seattle market pricing and your specific scope.</p>
+        <button class="btn btn-green" type="button">Get a Cost Estimate</button>
+      </div>
+      <div class="feas-card navy" onclick="window.location='contact.html'">
+        <div class="icon">📅</div>
+        <h3>Ready to Build?</h3>
+        <p>You've done your research and you're ready to move forward. Schedule a consultation with our team — no obligation.</p>
+        <button class="btn btn-dark" type="button">Schedule Consultation</button>
+      </div>
+      <div class="feas-card purple" onclick="window.location='land-acquisition.html'">
+        <div class="icon">📍</div>
+        <h3>Development Opportunity Review</h3>
+        <p>Own land you're thinking of developing or selling? Submit it for a full development opportunity and land value analysis.</p>
+        <button class="btn" type="button" style="background:#7c3aed;color:white">Submit Property</button>
+      </div>
+    </div>
+
+    <div class="form-panel" id="panel-canibuild">
+      <div class="form-card" style="max-width:680px;margin:0 auto">
+        <div class="section-eyebrow">Quick Feasibility Check</div>
+        <h3>Can I Build on My Property?</h3>
+        <p class="form-sub">We'll review zoning, lot coverage, setbacks, and development potential — and respond within 2 business days.</p>
+        <form name="feasibility-check" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="feasibility-check">
+          <p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+          <div class="form-grid">
+            <div class="form-group"><label>Name *</label><input name="name" required type="text" placeholder="Full name"></div>
+            <div class="form-group"><label>Email *</label><input name="email" required type="email" placeholder="you@example.com"></div>
+            <div class="form-group span2"><label>Property Address *</label><input name="address" required type="text" placeholder="Full address"></div>
+            <div class="form-group"><label>What Would You Like to Build?</label>
+              <select name="project_type"><option>DADU / ADU</option><option>New SFR</option><option>Duplex</option><option>Addition</option><option>Not sure yet</option></select>
+            </div>
+            <div class="form-group"><label>Do You Own the Property?</label>
+              <select name="ownership"><option>Yes, I own it</option><option>Under contract</option><option>Considering purchase</option></select>
+            </div>
+            <div class="form-group span2"><label>Additional Context</label><textarea name="notes" placeholder="Timeline, goals, any known zoning or constraints..."></textarea></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full mt-3">Submit for Feasibility Review</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="form-panel" id="panel-cost">
+      <div class="form-card" style="max-width:680px;margin:0 auto">
+        <div class="section-eyebrow">Cost Estimate Request</div>
+        <h3>What Will My Project Cost?</h3>
+        <p class="form-sub">We'll provide a realistic budget range based on your project scope and current Seattle market conditions.</p>
+        <form name="cost-estimate" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="cost-estimate">
+          <p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+          <div class="form-grid">
+            <div class="form-group"><label>Name *</label><input name="name" required type="text" placeholder="Full name"></div>
+            <div class="form-group"><label>Email *</label><input name="email" required type="email" placeholder="you@example.com"></div>
+            <div class="form-group"><label>Project Type *</label>
+              <select name="project_type" required><option>New SFR</option><option>DADU (detached)</option><option>ADU (attached)</option><option>Major Renovation</option><option>Duplex</option><option>Spec Home</option></select>
+            </div>
+            <div class="form-group"><label>Approx. Square Footage</label><input name="sqft" type="text" placeholder="e.g. 1,200 sqft"></div>
+            <div class="form-group span2"><label>Project Location</label><input name="location" type="text" placeholder="Address or neighborhood"></div>
+            <div class="form-group span2"><label>Describe Your Project *</label><textarea name="description" required placeholder="Style, finish level, timeline, budget expectations..."></textarea></div>
+          </div>
+          <button type="submit" class="btn btn-green btn-full mt-3">Request Cost Estimate</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="highlight-box mt-4">
+      <p><strong>Typical 2025–2026 Cost Ranges (Seattle):</strong> DADU/ADU construction typically runs <strong>$280–$380/sqft</strong>. New SFR construction ranges from <strong>$320–$480/sqft</strong> depending on site conditions and finish level. These are ballpark estimates — contact us for a project-specific analysis.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Roosevelt Builders LLC</h3>
+        <p>Locally owned Seattle construction &amp; development company specializing in DADU/ADU construction, urban infill, and single-family homes. Building affordable, livable, design-forward homes since 1991.</p>
+        <p class="footer-address">7500 Roosevelt Way NE · Seattle, WA 98115</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="team.html">Our Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html#sustainability">Sustainability</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="investors.html">Investors</a>
+        <a href="land-acquisition.html">Land Acquisition</a>
+        <a href="feasibility.html">Cost Estimates</a>
+        <a href="warranty.html">Warranty</a>
+        <a href="trade-partners.html">Trade Partners</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+        <a href="https://www.builtgreen.net" target="_blank" rel="noopener">Built Green</a>
+        <a href="feasibility.html">Get a Quote</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Roosevelt Builders LLC · Seattle, WA · WA Licensed General Contractor</span>
+      <span>micah@rooseveltbuilders.com</span>
+    </div>
+  </div>
+</footer>
+<script>
+function showPanel(id) {
+  document.querySelectorAll('.form-panel').forEach(p => p.classList.remove('visible'));
+  const panel = document.getElementById('panel-' + id);
+  if (panel) { panel.classList.add('visible'); panel.scrollIntoView({behavior:'smooth',block:'start'}); }
+}
+</script>
+</body>
+</html>

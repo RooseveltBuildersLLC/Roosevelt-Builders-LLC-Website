@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Roosevelt Builders Seattle</title>
+<meta name="description" content="Roosevelt Builders LLC — locally owned Seattle construction company since 1991. DADU specialists, Built Green member, committed to equity and sustainability.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-mark">RB</div>
+    <div class="nav-logo-text"><strong>Roosevelt Builders</strong><span>Seattle, WA · Est. 1991</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <div class="nav-dropdown">
+      <a href="projects.html">Projects ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="projects.html">All Projects</a>
+        <a href="projects.html?type=sfr">New Construction SFR</a>
+        <a href="projects.html?type=dadu">DADUs / ADUs</a>
+        <a href="projects.html?type=multifamily">Multifamily</a>
+        <a href="projects.html?type=renovation">Renovations</a>
+        <a href="projects.html?type=spec">Spec Homes</a>
+      </div>
+    </div>
+    <a href="investors.html">Investors</a>
+    <a href="land-acquisition.html">Land</a>
+    <div class="nav-dropdown">
+      <a href="faq.html">Resources ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="feasibility.html">Cost &amp; Feasibility</a>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+      </div>
+    </div>
+    <a href="trade-partners.html">Trade Partners</a>
+    <a href="team.html">Team</a>
+    <a href="warranty.html" class="nav-warranty">🔧 Warranty</a>
+    <a href="contact.html" class="nav-cta">Contact Us</a>
+  </div>
+</nav>
+<div class="page-hero">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> / About</div>
+    <h1>Who We Are</h1>
+    <p>A locally owned builder with 35+ years of Seattle expertise, committed to affordable, livable, and design-forward homes.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="split">
+      <div class="split-img">
+        <img src="https://images.squarespace-cdn.com/content/v1/62869d4f4f473f1506a03d5e/cea15a3a-7978-40dd-a97f-41e632884318/Screen+Shot+2022-07-12+at+3.24.35+PM.jpg" alt="Roosevelt Builders team" loading="lazy">
+      </div>
+      <div class="split-content">
+        <div class="section-eyebrow">Our Story</div>
+        <div class="section-title">Rooted in Seattle Since 1991</div>
+        <p>Roosevelt Builders LLC is a locally owned Real Estate Construction and Development Company with roots in Seattle dating back to 1991. We serve North Seattle, Shoreline, Lake Forest Park, Kenmore, and surrounding communities.</p>
+        <p>With a unique focus on DADU/ADU construction, SFR restoration, and urban infill development, Roosevelt Builders is committed to building affordable, livable, and design-forward homes — bringing expertise, integrity, and craftsmanship to every project.</p>
+        <ul class="check-list">
+          <li>Single family homes, DADUs/ADUs, multifamily &amp; renovations</li>
+          <li>Urban infill development specialists</li>
+          <li>Built Green certified — equity &amp; sustainability leaders</li>
+          <li>Full-service: design support through construction completion</li>
+          <li>1-year builder's warranty on all new construction</li>
+        </ul>
+        <a href="team.html" class="btn btn-primary">Meet the Team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="sustainability">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-eyebrow">Built Green Member</div>
+      <div class="section-title">Sustainability, Equity &amp; Social Justice</div>
+      <p class="section-subtitle">These aren't just words — they're embedded in how we build and who we build with.</p>
+    </div>
+    <div class="grid grid-2 mt-4">
+      <div class="icon-box"><div class="icon-box-icon">⚖️</div><div><h4>Equity &amp; Access</h4><p>Everyone deserves a fair opportunity to live in healthy, beautiful, and sustainable communities. We build with that in mind.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🤝</div><div><h4>Representation Matters</h4><p>We actively engage diverse voices in our decision-making — from staff to subcontractors to community stakeholders.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🔍</div><div><h4>Transparency &amp; Accountability</h4><p>We openly share our commitments and hold ourselves and our partners to high standards of equity and justice.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🌿</div><div><h4>Environmental Stewardship</h4><p>Sustainable materials, smart design, and reduced waste — we build with the next generation in mind.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">📚</div><div><h4>Continuous Learning</h4><p>The work of equity is ongoing. We commit to learning, evolving, and improving every day.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">✨</div><div><h4>Joy in Justice</h4><p>Equitable building creates spaces not just of fairness — but of joy, beauty, and dignity for everyone who lives there.</p></div></div>
+    </div>
+    <div class="text-center mt-4">
+      <a href="https://www.builtgreen.net" target="_blank" rel="noopener" class="btn btn-dark">Learn About Built Green →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-eyebrow">Where We Work</div>
+      <div class="section-title">Our Service Area</div>
+      <p class="section-subtitle">Primary focus on North Seattle, Shoreline, Lake Forest Park, Kenmore, and surrounding King County neighborhoods.</p>
+    </div>
+    <div class="highlight-box">
+      <p><strong>Primary communities served:</strong> North Seattle (Roosevelt, Maple Leaf, Northgate, Green Lake, Ravenna), Shoreline, Lake Forest Park, Kenmore, Bothell, and surrounding unincorporated King County. We occasionally take projects throughout Greater Seattle — contact us to discuss your location.</p>
+    </div>
+    <div class="text-center mt-4">
+      <a href="contact.html" class="btn btn-primary">Contact Us</a>
+      <a href="projects.html" class="btn btn-light" style="margin-left:1rem">View Our Projects</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Roosevelt Builders LLC</h3>
+        <p>Locally owned Seattle construction &amp; development company specializing in DADU/ADU construction, urban infill, and single-family homes. Building affordable, livable, design-forward homes since 1991.</p>
+        <p class="footer-address">7500 Roosevelt Way NE · Seattle, WA 98115</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="team.html">Our Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html#sustainability">Sustainability</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="investors.html">Investors</a>
+        <a href="land-acquisition.html">Land Acquisition</a>
+        <a href="feasibility.html">Cost Estimates</a>
+        <a href="warranty.html">Warranty</a>
+        <a href="trade-partners.html">Trade Partners</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+        <a href="https://www.builtgreen.net" target="_blank" rel="noopener">Built Green</a>
+        <a href="feasibility.html">Get a Quote</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Roosevelt Builders LLC · Seattle, WA · WA Licensed General Contractor</span>
+      <span>micah@rooseveltbuilders.com</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('a[href="about.html"]').forEach(a => a.classList.add('active'));
+</script>
+</body>
+</html>

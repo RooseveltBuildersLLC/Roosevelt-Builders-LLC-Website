@@ -1,0 +1,78 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "projects"
+    label: "Projects"
+    label_singular: "Project"
+    description: "Add, edit, or remove completed and upcoming projects."
+    file: "data/projects.json"
+    format: json
+    fields:
+      - label: "Projects List"
+        name: "projects"
+        widget: "list"
+        label_singular: "Project"
+        fields:
+          - { label: "Project Title", name: "title", widget: "string", hint: "e.g. Stone Ave N Residence" }
+          - label: "Project Type"
+            name: "type"
+            widget: "select"
+            options:
+              - { label: "New Construction SFR", value: "sfr" }
+              - { label: "DADU / ADU", value: "dadu" }
+              - { label: "Multifamily", value: "multifamily" }
+              - { label: "Major Renovation", value: "renovation" }
+              - { label: "Spec Home", value: "spec" }
+          - { label: "Type Label (display text)", name: "typeLabel", widget: "string", hint: "e.g. New Construction SFR" }
+          - { label: "Location", name: "location", widget: "string", hint: "e.g. Shoreline, WA" }
+          - { label: "Year Completed", name: "year", widget: "string", hint: "e.g. 2025" }
+          - { label: "Square Footage", name: "sqft", widget: "string", hint: "e.g. 1,850" }
+          - { label: "Project Photo", name: "image", widget: "image", required: false, hint: "Upload a photo of the project" }
+          - { label: "Description", name: "description", widget: "text", hint: "2-3 sentence project description" }
+          - { label: "Scope of Work", name: "scope", widget: "string", hint: "e.g. Ground-up new construction" }
+          - { label: "Timeline", name: "timeline", widget: "string", hint: "e.g. 12 months" }
+          - { label: "Feature on Homepage?", name: "featured", widget: "boolean", default: false }
+
+  - name: "team"
+    label: "Team Members"
+    label_singular: "Team Member"
+    description: "Manage team member profiles, photos, and bios."
+    file: "data/team.json"
+    format: json
+    fields:
+      - label: "Team Members"
+        name: "members"
+        widget: "list"
+        label_singular: "Team Member"
+        fields:
+          - { label: "Full Name", name: "name", widget: "string" }
+          - { label: "Job Title", name: "title", widget: "string", hint: "e.g. Project Manager" }
+          - { label: "Bio", name: "bio", widget: "text" }
+          - { label: "Photo", name: "photo", widget: "image", required: false }
+          - label: "Certifications / Tags"
+            name: "certifications"
+            widget: "list"
+            field:
+              label: "Certification"
+              name: "cert"
+              widget: "string"
+            hint: "e.g. WA Licensed GC, OSHA 30"
+
+  - name: "settings"
+    label: "Site Settings"
+    description: "Update phone number, email, address, and homepage stats."
+    file: "data/settings.json"
+    format: json
+    fields:
+      - { label: "Phone Number", name: "phone", widget: "string" }
+      - { label: "Email Address", name: "email", widget: "string" }
+      - { label: "Office Address", name: "address", widget: "string" }
+      - { label: "Stat: Years in Business", name: "stat_years", widget: "string", hint: "e.g. 35+" }
+      - { label: "Stat: Homes Completed", name: "stat_homes", widget: "string", hint: "e.g. 150+" }
+      - { label: "Stat: Construction Volume", name: "stat_volume", widget: "string", hint: "e.g. $60M+" }
+      - { label: "Stat: Service Area", name: "stat_area", widget: "string", hint: "e.g. North Seattle" }

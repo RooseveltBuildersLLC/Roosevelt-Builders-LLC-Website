@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Roosevelt Builders Seattle</title>
+<meta name="description" content="Get in touch with Roosevelt Builders — homeowner inquiries, investor partnerships, land submissions, warranty requests, and trade partner registration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.contact-tab-nav { display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:2rem; }
+.contact-tab { padding:0.5rem 1.1rem; border-radius:20px; font-size:0.82rem; font-weight:700; cursor:pointer; border:2px solid var(--border); background:white; color:var(--gray); transition:all 0.18s; font-family:'Inter',sans-serif; }
+.contact-tab.active { background:var(--navy); color:white; border-color:var(--navy); }
+.contact-panel { display:none; }
+.contact-panel.active { display:block; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-mark">RB</div>
+    <div class="nav-logo-text"><strong>Roosevelt Builders</strong><span>Seattle, WA · Est. 1991</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <div class="nav-dropdown">
+      <a href="projects.html">Projects ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="projects.html">All Projects</a>
+        <a href="projects.html?type=sfr">New Construction SFR</a>
+        <a href="projects.html?type=dadu">DADUs / ADUs</a>
+        <a href="projects.html?type=multifamily">Multifamily</a>
+        <a href="projects.html?type=renovation">Renovations</a>
+        <a href="projects.html?type=spec">Spec Homes</a>
+      </div>
+    </div>
+    <a href="investors.html">Investors</a>
+    <a href="land-acquisition.html">Land</a>
+    <div class="nav-dropdown">
+      <a href="faq.html">Resources ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="feasibility.html">Cost &amp; Feasibility</a>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+      </div>
+    </div>
+    <a href="trade-partners.html">Trade Partners</a>
+    <a href="team.html">Team</a>
+    <a href="warranty.html" class="nav-warranty">🔧 Warranty</a>
+    <a href="contact.html" class="nav-cta">Contact Us</a>
+  </div>
+</nav>
+<div class="page-hero">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <h1>Get In Touch</h1>
+    <p>Choose the type of inquiry below and we'll make sure it gets to the right person on our team.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div style="display:grid;grid-template-columns:300px 1fr;gap:4rem;align-items:start">
+
+      <div>
+        <div class="section-eyebrow">Roosevelt Builders LLC</div>
+        <div class="section-title" style="font-size:1.5rem;margin-bottom:1.5rem">Our Office</div>
+        <div class="icon-box"><div class="icon-box-icon">📍</div><div><h4>Address</h4><p>7500 Roosevelt Way NE<br>Seattle, WA 98115</p></div></div>
+        <div class="icon-box mt-2"><div class="icon-box-icon">📞</div><div><h4>Phone</h4><p><a href="tel:+12065550000" style="color:var(--amber);font-weight:700;text-decoration:none">(206) 555-0000</a></p></div></div>
+        <div class="icon-box mt-2"><div class="icon-box-icon">✉️</div><div><h4>Email</h4><p><a href="mailto:micah@rooseveltbuilders.com" style="color:var(--amber);font-weight:700;text-decoration:none;word-break:break-all">micah@rooseveltbuilders.com</a></p></div></div>
+        <hr class="divider">
+        <div class="section-eyebrow">Quick Links</div>
+        <div style="display:flex;flex-direction:column;gap:0.6rem;margin-top:1rem">
+          <a href="warranty.html" class="btn btn-light" style="justify-content:flex-start">🔧 Submit Warranty Request</a>
+          <a href="land-acquisition.html" class="btn btn-light" style="justify-content:flex-start">📍 Submit Land Opportunity</a>
+          <a href="trade-partners.html" class="btn btn-light" style="justify-content:flex-start">🔨 Trade Partner Registration</a>
+          <a href="feasibility.html" class="btn btn-light" style="justify-content:flex-start">💰 Get a Cost Estimate</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-tab-nav">
+          <button class="contact-tab active" onclick="switchTab('homeowner')">Homeowner</button>
+          <button class="contact-tab" onclick="switchTab('investor')">Investor</button>
+          <button class="contact-tab" onclick="switchTab('general')">General</button>
+        </div>
+
+        <div class="contact-panel active" id="tab-homeowner">
+          <div class="form-card">
+            <h3>Homeowner Inquiry</h3>
+            <p class="form-sub">Interested in buying one of our homes or building with us? Tell us about your project.</p>
+            <form name="homeowner-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="homeowner-inquiry">
+              <p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+              <div class="form-grid">
+                <div class="form-group"><label>Name *</label><input name="name" required type="text" placeholder="Full name"></div>
+                <div class="form-group"><label>Phone *</label><input name="phone" required type="tel" placeholder="(206) 555-0000"></div>
+                <div class="form-group span2"><label>Email *</label><input name="email" required type="email" placeholder="you@example.com"></div>
+                <div class="form-group"><label>I'm interested in...</label>
+                  <select name="interest">
+                    <option>Buying a completed home</option>
+                    <option>Building a new home</option>
+                    <option>Adding a DADU / ADU</option>
+                    <option>Home renovation</option>
+                    <option>Just exploring</option>
+                  </select>
+                </div>
+                <div class="form-group"><label>Timeline</label>
+                  <select name="timeline">
+                    <option>Ready now</option><option>3–6 months</option>
+                    <option>6–12 months</option><option>1+ years</option>
+                  </select>
+                </div>
+                <div class="form-group span2"><label>Message *</label>
+                  <textarea name="message" required placeholder="Tell us about your project, neighborhood, budget, or any questions..."></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full mt-3">Send Message</button>
+              <p class="form-note text-center">We'll respond within one business day.</p>
+            </form>
+          </div>
+        </div>
+
+        <div class="contact-panel" id="tab-investor">
+          <div class="form-card">
+            <h3>Investor Inquiry</h3>
+            <p class="form-sub">Looking to partner on a development project or hire us as your builder? Let's talk.</p>
+            <form name="contact-investor" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact-investor">
+              <p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+              <div class="form-grid">
+                <div class="form-group"><label>Name *</label><input name="name" required type="text" placeholder="Full name"></div>
+                <div class="form-group"><label>Company</label><input name="company" type="text" placeholder="Company name"></div>
+                <div class="form-group"><label>Email *</label><input name="email" required type="email" placeholder="you@example.com"></div>
+                <div class="form-group"><label>Phone *</label><input name="phone" required type="tel" placeholder="(206) 555-0000"></div>
+                <div class="form-group"><label>Project Interest</label>
+                  <select name="project_type">
+                    <option>Spec home</option><option>DADU / ADU</option>
+                    <option>Infill development</option><option>Small subdivision</option>
+                    <option>Cottage housing</option><option>Development partnership</option>
+                  </select>
+                </div>
+                <div class="form-group"><label>Investment Range</label>
+                  <select name="budget">
+                    <option>Under $500K</option><option>$500K–$1M</option>
+                    <option>$1M–$3M</option><option>$3M+</option>
+                  </select>
+                </div>
+                <div class="form-group span2"><label>Message *</label>
+                  <textarea name="message" required placeholder="Tell us about your investment goals, timeline, and any land you have in mind..."></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full mt-3">Send Investor Inquiry</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="contact-panel" id="tab-general">
+          <div class="form-card">
+            <h3>General Contact</h3>
+            <p class="form-sub">Any other question? We'll get it to the right person.</p>
+            <form name="general-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="general-contact">
+              <p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+              <div class="form-grid">
+                <div class="form-group"><label>Name *</label><input name="name" required type="text" placeholder="Full name"></div>
+                <div class="form-group"><label>Email *</label><input name="email" required type="email" placeholder="you@example.com"></div>
+                <div class="form-group span2"><label>Subject</label><input name="subject" type="text" placeholder="What's this about?"></div>
+                <div class="form-group span2"><label>Message *</label>
+                  <textarea name="message" required style="min-height:140px" placeholder="Your message..."></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full mt-3">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Roosevelt Builders LLC</h3>
+        <p>Locally owned Seattle construction &amp; development company specializing in DADU/ADU construction, urban infill, and single-family homes. Building affordable, livable, design-forward homes since 1991.</p>
+        <p class="footer-address">7500 Roosevelt Way NE · Seattle, WA 98115</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="team.html">Our Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html#sustainability">Sustainability</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="investors.html">Investors</a>
+        <a href="land-acquisition.html">Land Acquisition</a>
+        <a href="feasibility.html">Cost Estimates</a>
+        <a href="warranty.html">Warranty</a>
+        <a href="trade-partners.html">Trade Partners</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+        <a href="https://www.builtgreen.net" target="_blank" rel="noopener">Built Green</a>
+        <a href="feasibility.html">Get a Quote</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Roosevelt Builders LLC · Seattle, WA · WA Licensed General Contractor</span>
+      <span>micah@rooseveltbuilders.com</span>
+    </div>
+  </div>
+</footer>
+<script>
+function switchTab(id) {
+  document.querySelectorAll('.contact-tab').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.contact-panel').forEach(p => p.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('tab-' + id).classList.add('active');
+}
+</script>
+</body>
+</html>

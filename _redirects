@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investors &amp; Developers | Roosevelt Builders Seattle</title>
+<meta name="description" content="Partner with Roosevelt Builders for spec homes, infill development, DADUs, small subdivisions, and cottage housing across North Seattle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-mark">RB</div>
+    <div class="nav-logo-text"><strong>Roosevelt Builders</strong><span>Seattle, WA · Est. 1991</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <div class="nav-dropdown">
+      <a href="projects.html">Projects ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="projects.html">All Projects</a>
+        <a href="projects.html?type=sfr">New Construction SFR</a>
+        <a href="projects.html?type=dadu">DADUs / ADUs</a>
+        <a href="projects.html?type=multifamily">Multifamily</a>
+        <a href="projects.html?type=renovation">Renovations</a>
+        <a href="projects.html?type=spec">Spec Homes</a>
+      </div>
+    </div>
+    <a href="investors.html">Investors</a>
+    <a href="land-acquisition.html">Land</a>
+    <div class="nav-dropdown">
+      <a href="faq.html">Resources ▾</a>
+      <div class="nav-dropdown-menu">
+        <a href="feasibility.html">Cost &amp; Feasibility</a>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+      </div>
+    </div>
+    <a href="trade-partners.html">Trade Partners</a>
+    <a href="team.html">Team</a>
+    <a href="warranty.html" class="nav-warranty">🔧 Warranty</a>
+    <a href="contact.html" class="nav-cta">Contact Us</a>
+  </div>
+</nav>
+<div class="page-hero">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Investors &amp; Developers</div>
+    <h1>Build With Us</h1>
+    <p>Spec homes, infill development, DADUs, small subdivisions, and cottage housing. Roosevelt Builders is your trusted Seattle construction partner.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">What We Build for Investors</div>
+      <div class="section-title">Development Expertise You Can Count On</div>
+    </div>
+    <div class="grid grid-3">
+      <div class="icon-box"><div class="icon-box-icon">🏠</div><div><h4>Spec Homes</h4><p>Ground-up single-family spec homes on infill lots — designed to sell quickly at premium prices with strong curb appeal and market-aligned finishes.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🏘️</div><div><h4>Infill Development</h4><p>Maximize underutilized urban lots with new construction that meets North Seattle market demand and delivers strong investor returns.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🏡</div><div><h4>DADUs &amp; ADUs</h4><p>Fully permitted detached and attached accessory dwelling units that add immediate rental income or resale value to existing properties.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🏗️</div><div><h4>Small Subdivisions</h4><p>Short-plat and lot-split projects that create multiple sellable or rentable parcels from a single site — multiplying your investment.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🌿</div><div><h4>Cottage Housing</h4><p>Compact, efficient cottage clusters enabled by Seattle's evolving zoning codes — high density, strong returns, community-friendly design.</p></div></div>
+      <div class="icon-box"><div class="icon-box-icon">🤝</div><div><h4>Development Partnerships</h4><p>Land-to-close partnerships where we handle all construction management and you provide the land or equity. Transparent, predictable process.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-eyebrow">Our Process</div>
+      <div class="section-title">From Site to Sale — A Predictable Path</div>
+    </div>
+    <div class="steps mt-4">
+      <div class="step"><div class="step-num">1</div><div class="step-title">Site Acquisition</div><div class="step-desc">Identify &amp; evaluate the right opportunity with our local market expertise</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-title">Feasibility Review</div><div class="step-desc">Zoning, constraints, and full financial pro forma modeling</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-title">Design</div><div class="step-desc">Architecture &amp; plans optimized for speed to market and ROI</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-title">Permitting</div><div class="step-desc">We manage the full permit process — no surprises</div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-title">Construction</div><div class="step-desc">On-time, on-budget delivery with milestone reporting</div></div>
+      <div class="step"><div class="step-num">6</div><div class="step-title">Completion</div><div class="step-desc">Sale, lease-up, or portfolio hold — we support your exit strategy</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="split">
+      <div class="split-content">
+        <div class="section-eyebrow">Why Roosevelt Builders</div>
+        <div class="section-title">Experience That Protects Your Investment</div>
+        <p>We bring 35 years of Seattle construction knowledge to every deal — so you're not paying for our learning curve. Our subcontractor relationships, permitting expertise, and local market knowledge translate directly into better returns for you.</p>
+        <ul class="check-list">
+          <li>Deep local knowledge of Seattle permitting, zoning &amp; neighborhood dynamics</li>
+          <li>Predictable process with clear milestone reporting and transparent costs</li>
+          <li>Strong, vetted subcontractor relationships = competitive pricing</li>
+          <li>Exit strategy expertise: rent, sell, 1031 exchange, or portfolio hold</li>
+          <li>References from active investor clients available upon request</li>
+          <li>Built Green member — sustainability that adds market value</li>
+        </ul>
+        <a href="#investor-form" class="btn btn-primary">Schedule an Investor Call</a>
+      </div>
+      <div class="split-img">
+        <img src="https://images.squarespace-cdn.com/content/v1/62869d4f4f473f1506a03d5e/d1d43082-705f-4601-a267-cedb3618e8cb/2-web-or-mls-+Stone+Ave+N-002.jpg" alt="Roosevelt Builders spec home" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="investor-form">
+  <div class="section-inner" style="max-width:700px">
+    <div class="section-header centered">
+      <div class="section-eyebrow">Get Started</div>
+      <div class="section-title">Investor Inquiry</div>
+      <p class="section-subtitle">Tell us about your project and we'll follow up within one business day.</p>
+    </div>
+    <div class="form-card mt-4">
+      <form name="investor-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="investor-inquiry">
+        <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="form-grid">
+          <div class="form-group"><label for="inv-name">Your Name *</label><input id="inv-name" name="name" type="text" required placeholder="Full name"></div>
+          <div class="form-group"><label for="inv-phone">Phone *</label><input id="inv-phone" name="phone" type="tel" required placeholder="(206) 555-0000"></div>
+          <div class="form-group"><label for="inv-email">Email *</label><input id="inv-email" name="email" type="email" required placeholder="you@example.com"></div>
+          <div class="form-group"><label for="inv-company">Company (optional)</label><input id="inv-company" name="company" type="text" placeholder="Company name"></div>
+          <div class="form-group"><label for="inv-type">Project Type *</label>
+            <select id="inv-type" name="project_type" required>
+              <option value="">Select type...</option>
+              <option>Spec Home</option><option>DADU / ADU</option><option>Infill Development</option>
+              <option>Small Subdivision</option><option>Cottage Housing</option><option>Development Partnership</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="inv-budget">Investment Range</label>
+            <select id="inv-budget" name="budget">
+              <option value="">Select range...</option>
+              <option>Under $500K</option><option>$500K–$1M</option><option>$1M–$3M</option><option>$3M+</option>
+            </select>
+          </div>
+          <div class="form-group span2"><label for="inv-msg">Tell Us About Your Project *</label>
+            <textarea id="inv-msg" name="message" required placeholder="Location, timeline, goals, any land you have in mind..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full mt-3">Submit Investor Inquiry</button>
+        <p class="form-note text-center">We'll follow up within one business day.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Roosevelt Builders LLC</h3>
+        <p>Locally owned Seattle construction &amp; development company specializing in DADU/ADU construction, urban infill, and single-family homes. Building affordable, livable, design-forward homes since 1991.</p>
+        <p class="footer-address">7500 Roosevelt Way NE · Seattle, WA 98115</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="team.html">Our Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html#sustainability">Sustainability</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="investors.html">Investors</a>
+        <a href="land-acquisition.html">Land Acquisition</a>
+        <a href="feasibility.html">Cost Estimates</a>
+        <a href="warranty.html">Warranty</a>
+        <a href="trade-partners.html">Trade Partners</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="faq.html">FAQ</a>
+        <a href="neighbors.html">Neighbor Info</a>
+        <a href="https://www.builtgreen.net" target="_blank" rel="noopener">Built Green</a>
+        <a href="feasibility.html">Get a Quote</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Roosevelt Builders LLC · Seattle, WA · WA Licensed General Contractor</span>
+      <span>micah@rooseveltbuilders.com</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
